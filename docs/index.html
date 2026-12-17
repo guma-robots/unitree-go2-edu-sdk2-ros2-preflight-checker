@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unitree Go2 EDU &amp; G1 EDU SDK2 / ROS 2 Preflight Checker</title>
+  <meta name="description" content="Zero-dependency Unitree Go2 EDU and G1 EDU SDK2, ROS 2 CycloneDDS, LiDAR subnet, and 48-point pre-owned lab readiness checker." />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 880px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #111827; }
+    code, pre { background: #f3f4f6; border-radius: 6px; padding: 2px 6px; font-size: 0.92em; }
+    pre { padding: 14px; overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; margin: 18px 0; }
+    th, td { border: 1px solid #d1d5db; padding: 8px 10px; text-align: left; }
+    th { background: #f9fafb; }
+    .links a { margin-right: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Unitree Go2 EDU &amp; G1 EDU SDK2 / ROS 2 Preflight Checker</h1>
+  <p>Offline zero-dependency Python 3.9+ validator for <code>unitree_sdk2</code> edition boundaries, <code>ROS 2 CycloneDDS</code> NIC/MTU/domain gates, Ethernet LiDAR subnet parity, and pre-owned 48-point lab handoff readiness.</p>
+  <p class="links">
+    <a href="https://github.com/guma-robots/unitree-go2-edu-sdk2-ros2-preflight-checker">GitHub Repository</a>
+    <a href="https://www.lllrobots.com/?utm_source=github_pages&utm_medium=docs&utm_campaign=unitree-go2-edu-sdk2-ros2-preflight-checker">GUMA Robots</a>
+    <a href="https://goomrobot.com/?utm_source=github_pages&utm_medium=docs&utm_campaign=unitree-go2-edu-sdk2-ros2-preflight-checker">GoOM Robot</a>
+    <a href="https://robotandpet.com/?utm_source=github_pages&utm_medium=docs&utm_campaign=unitree-go2-edu-sdk2-ros2-preflight-checker">JiFuBao Pre-Owned 48-Pt Inspection</a>
+  </p>
+  <h2>Core Lab Gates</h2>
+  <table>
+    <tr><th>Gate</th><th>Rule</th><th>Outcome</th></tr>
+    <tr><td>Edition Boundary</td><td><code>edu</code> vs <code>pro</code> / <code>air</code> / <code>standard</code></td><td><code>air</code> &amp; <code>pro</code> fail closed when low-level SDK2 or Orin NX SSH is requested</td></tr>
+    <tr><td>CycloneDDS Link</td><td><code>CYCLONEDDS_URI</code>, physical NIC, <code>MTU &gt;= 1500</code>, <code>domain_id</code></td><td>Rejects loopback bind, low MTU fragmentation, and subnet mismatch</td></tr>
+    <tr><td>LiDAR &amp; IMU</td><td><code>mid360_eth</code> / <code>l1_eth</code> / <code>hesai_xt16</code> subnet + PTP + IMU</td><td>Validates LiDAR host alias subnet and IMU packet availability</td></tr>
+    <tr><td>48-Pt Pre-Owned Check</td><td>48-pt report, Orin SSH, E-stop keyfob, battery <code>SOH &gt;= 80%</code></td><td>Rejects unverified pre-owned lab handoff or <code>SOH &lt; 70%</code></td></tr>
+  </table>
+  <h2>Run Locally</h2>
+  <pre>PYTHONPATH=src python3 -m unitree_sdk2_preflight.cli demo
+PYTHONPATH=src python3 -m unitree_sdk2_preflight.cli audit examples/go2_edu_mid360_pass.json --json</pre>
+</body>
+</html>

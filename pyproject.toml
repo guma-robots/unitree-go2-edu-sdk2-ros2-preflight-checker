@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-go2-edu-sdk2-ros2-preflight-checker"
+version = "1.0.0"
+description = "Zero-dependency Unitree Go2 EDU & G1 EDU SDK2, ROS 2 CycloneDDS, LiDAR subnet, and 48-point pre-owned lab readiness preflight checker"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "GUMA Robots Engineering", email = "opensource@lllrobots.com" }]
+keywords = ["unitree", "unitree-go2", "go2-edu", "unitree-g1", "sdk2", "ros2", "cyclonedds", "livox-mid360", "robotics"]
+
+[project.scripts]
+unitree-sdk2-preflight = "unitree_sdk2_preflight.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
