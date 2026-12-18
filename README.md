@@ -6,6 +6,15 @@
 
 ---
 
+<!-- HERO_VISUAL_30S:START -->
+<table>
+  <tr>
+    <td width="36%"><img src="https://robotandpet.com/api/v1/assets/real-shots/go2-edu-bj-front.webp" alt="Unitree Go2 EDU hardware front view"></td>
+    <td><strong>30-Second Preflight Check (No Dependencies):</strong><br><code>git clone https://github.com/guma-robots/unitree-go2-edu-sdk2-ros2-preflight-checker.git &amp;&amp; cd unitree-go2-edu-sdk2-ros2-preflight-checker &amp;&amp; PYTHONPATH=src python3 -m unitree_go2_preflight.cli demo</code><br><br>Verify <code>Orin NX</code>, <code>unitree_sdk2</code>, <code>CycloneDDS</code> MTU/XML, LiDAR subnet, and 48-point pre-owned BMS readiness · <a href="https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_hero&utm_campaign=unitree-go2-edu-sdk2-ros2-preflight-checker"><strong>JiFuBao 48-Pt Used Lab Units</strong></a> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_hero&utm_campaign=unitree-go2-edu-sdk2-ros2-preflight-checker"><strong>Robots Studio Demo</strong></a></td>
+  </tr>
+</table>
+<!-- HERO_VISUAL_30S:END -->
+
 ## Why robotics labs run this before first power-on
 
 Most lab setup delays on Unitree `Go2` and `G1` platforms happen before any locomotion or SLAM node runs:
