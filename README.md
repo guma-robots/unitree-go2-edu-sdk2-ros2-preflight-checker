@@ -1,5 +1,11 @@
 # unitree-go2-edu-sdk2-ros2-preflight-checker
 
+<!-- JIFUBAO_TOP_DESK:START -->
+> **Overseas New Unitree / Event Rental (EXW-DDP, custom quote · `400-160-6010`)**: [**Wholesale Quote**](https://www.lllrobots.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-go2-edu-sdk2-ros2-preflight-checker) | [**Event Rental**](https://www.lllrobots.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-go2-edu-sdk2-ros2-preflight-checker) *(H1-2/H2/H2-X for research & static display only; stage choreography uses G1/R1)*
+> **48-Pt Inspected Used Unitree Export (`400-110-1606`)**: [**JiFuBao (`robotandpet.com`)**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-go2-edu-sdk2-ros2-preflight-checker) — live Shanghai bench-test video & battery health logs
+> **Custom Enterprise Dev & Shanghai Tech Tour**: [**Go2 EDU / B2 SDK2 Patrol & Lab Preflight Dev (IP67; Ex zones require B2-Ex)**](https://www.lllrobots.com/solutions/power-grid-substation-inspection.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-go2-edu-sdk2-ros2-preflight-checker) | [**Book Shanghai Showroom / Overseas Tech Tour**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-go2-edu-sdk2-ros2-preflight-checker)
+<!-- JIFUBAO_TOP_DESK:END -->
+
 **Zero-dependency Python 3.9+ preflight checker for Unitree `Go2 EDU` and `G1 EDU` low-level `unitree_sdk2`, `ROS 2 CycloneDDS`, `Unitree L1` / `Livox Mid-360` LiDAR subnets, and pre-owned 48-point lab readiness.**
 
 [中文说明 (README_zh.md)](README_zh.md) · [Bilingual Preflight Matrix](https://guma-robots.github.io/unitree-go2-edu-sdk2-ros2-preflight-checker/) · [GitHub Pages Guide](docs/SDK2_ROS2_PREFLIGHT_ZH_EN.md) · [GUMA Robots](https://www.lllrobots.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-go2-edu-sdk2-ros2-preflight-checker) · [JiFuBao Pre-Owned Lab Units](https://robotandpet.com/?utm_source=github&utm_medium=readme&utm_campaign=unitree-go2-edu-sdk2-ros2-preflight-checker)
